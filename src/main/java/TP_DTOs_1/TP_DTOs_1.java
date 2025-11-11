@@ -1,7 +1,6 @@
 package TP_DTOs_1;
 
 import java.util.*;
-import java.util.stream.Collectors;
 public class TP_DTOs_1 {
     public static void main(String[] args) {
         List<ProductoDTO> listaProductoDTO = new ArrayList<>();
