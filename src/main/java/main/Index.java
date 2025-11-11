@@ -12,6 +12,8 @@ import TP_DTOs_2.TP_DTOs_2;
 import TP_Loombok_1.TP_Loombok_1;
 import TP_Loombok_2.TP_Loombok_2;
 import TP_Funcional.TP_Funcional;
+import TP_Funcional_2.TP_Funcional_2;
+import TP_Spring_1.TP_Spring_1;
 
 import java.util.Scanner;
 
@@ -36,6 +38,8 @@ public class Index {
             System.out.println("10. TP Lombok 1 - Persona");
             System.out.println("11. TP Lombok 2 - Usuario");
             System.out.println("12. TP Funcional - Streams y Programación Funcional");
+            System.out.println("13. TP Funcional 2 - Streams (Productos)");
+            System.out.println("14. TP Spring 1 - JPA y Hibernate");
             System.out.println("0.  Salir");
             System.out.println("════════════════════════════════════════════════");
             System.out.print("Seleccione una opción: ");
@@ -81,6 +85,12 @@ public class Index {
                     break;
                 case 12:
                     TP_Funcional.main(new String[]{});
+                    break;
+                case 13:
+                    TP_Funcional_2.main(new String[]{});
+                    break;
+                case 14:
+                    TP_Spring_1.main(new String[]{});
                     break;
                 case 0:
                     System.out.println("¡Hasta luego!");
